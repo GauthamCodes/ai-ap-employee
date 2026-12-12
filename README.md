@@ -130,3 +130,9 @@ OPENAI_API_KEY=sk-...
 | Xero | `print()` | Xero REST API |
 | Payment | `print()` | BACS file / banking API |
 | Storage | In-memory dict | PostgreSQL + pgvector |
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
